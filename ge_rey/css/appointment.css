@@ -1,0 +1,135 @@
+.appoint {
+    justify-content: center;
+    margin: auto;
+    background: rgba(231, 227, 227, 0.9);
+    border-radius: 8px;
+    padding: 15px 23px;
+    width: 25%;
+    max-width: 50%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    margin-bottom: 80px;
+}
+#appointmentDetails {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 5%;
+}
+#appointmentInfo span {
+    color: red;
+}
+#appointmentDetails input {
+    margin: 5%;
+}
+#appointmentDetails label {
+    padding: 5%;
+}
+#cart {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.dateAlign {
+    margin-top: 5%;
+    padding: 3%;
+}
+#setDate {
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding-right: 2%;
+    max-width: 100%;
+}
+#cart ul {
+    list-style-type: none;
+    padding: 0;
+}
+#cart button {
+    margin-left: 5%;
+    padding: 3% 8%;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(205, 40, 18);
+    color: #ffffff;
+    cursor: pointer;
+}
+
+#cartlist {
+    background-color: #ffffff;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    max-width: 100%;
+    text-align: center;
+}
+
+#cartlist li {
+    background-color: #f9f9f9;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: black;
+}
+
+
+#appointlist{ 
+    text-align: center;
+
+}
+
+#appointlist li {
+    background-color: #f9f9f9;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    justify-content: space-between;
+    align-items: center;
+    color: black;
+}
+
+#appointlist li.unavail {
+    background-color: darkgrey;
+}
+
+#appointlist button.unavail {
+    background-color: darkred;
+    cursor: not-allowed;
+}
+
+#appointlist li.appointed {
+    background-color: lightblue;
+}
+
+#appointlist button.appointed {
+    background-color: green;
+}
+#setDate {
+    display:flex;
+    padding-top: 5%;
+    font-size: 95%;
+    align-items: center;
+    text-align: center;
+}
+#setDate button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    color: #ffffff;
+    cursor: pointer;
+}
+#setDate button:disabled {
+    cursor: not-allowed;
+    background-color: lightgrey;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
